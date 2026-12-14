@@ -1,4 +1,4 @@
-> [!INFO]
+> [!NOTE]
 >
 > ## Downloads have moved to https://codeberg.org/cohae/deimos/releases
 
