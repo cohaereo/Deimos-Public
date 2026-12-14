@@ -1,6 +1,6 @@
-> [!WARNING]
+> [!INFO]
 >
-> ## Deimos is a work in progress tool. Don't expect everything to work yet
+> ## Downloads have moved to https://codeberg.org/cohae/deimos/releases
 
 ![Deimos Logo](./assets/deimos.png)
 
